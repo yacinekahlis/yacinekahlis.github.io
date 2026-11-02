@@ -40,12 +40,12 @@
   <nav><a href="../">Mane</a></nav>
 
   <h1>Privacy Policy</h1>
-  <p class="date">Effective date: September 24, 2026</p>
+  <p class="date">Effective date: November 1, 2026</p>
 
   <p>This Privacy Policy explains how Mane (&ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, uses, and protects your information when you use the Mane mobile application (the &ldquo;App&rdquo;), published by Yacine Kahlis. By using the App you agree to the practices described here.</p>
 
   <div class="callout">
-    <p><strong>The short version:</strong> Mane has no account, no login, and never asks for your email. Your hair photos, readings, routine and notes are stored on your device. When you take a scan or scan a product, the photos are sent over an encrypted connection to our server and an AI provider for the reading; our server does not store them. No ads, we never sell your data, and we do not track you across other apps.</p>
+    <p><strong>The short version:</strong> Mane has no account, no login, and never asks for your email. Your hair photos, readings, plan, pictures and products are stored on your device. When you take a scan, ask for your Day 90 picture, try a look or add a product, a copy of the photo is sent over an encrypted connection to our server and an AI provider to make the reading or the picture; our server does not store your photos. No ads, we never sell your data, and we do not track you across other apps.</p>
   </div>
 
   <h2>Your anonymous identifier</h2>
@@ -53,23 +53,29 @@
 
   <h2>Information stored on your device only</h2>
   <ul>
-    <li><strong>Hair photos:</strong> the photos you take for each weekly scan (three views: back, part and hairline) and the photos of your product packaging.</li>
-    <li><strong>Scan readings:</strong> your Hair Score, its indices, and the notes that come with each reading.</li>
-    <li><strong>Profile:</strong> your first name (if you give one), your goals, and your hair profile, such as curl pattern and length.</li>
-    <li><strong>Routine and care:</strong> your routine, your product shelf, and your care log.</li>
+    <li><strong>Hair photos:</strong> the photos you take for each scan (three views: back, part and hairline) and the photos of your products.</li>
+    <li><strong>Scan readings:</strong> your Hair Score, its rings, and the notes that come with each reading.</li>
+    <li><strong>Pictures made for you:</strong> your Day 90 picture and the looks you try.</li>
+    <li><strong>Profile:</strong> your goals and your hair profile, such as hair type and length.</li>
+    <li><strong>Plan and shelf:</strong> your progress through the 90-day plan, your products and their verdicts.</li>
     <li><strong>Reminders:</strong> your reminder settings.</li>
   </ul>
   <p>This data lives in the App's local storage on your device. It may be included in the device backups you configure with Apple (iCloud or local backups). Those backups are managed by Apple under your Apple account; we have no access to them.</p>
 
-  <h2>Photos sent for analysis</h2>
-  <p>When you take a scan (the onboarding scan or a weekly scan) or scan a product, the App sends those photos over an encrypted connection to our server. Our server passes them to an AI provider, which produces the reading, and returns the result to the App. Our server does not store the photos.</p>
-  <p>For your weekly review, the App also sends text context: your goal, your scores, your routine steps, the kinds of products you own, and events you logged (for example a trim).</p>
-  <p>The AI provider processes this data under its API terms, which do not allow it to use the content to train its models.</p>
+  <h2>Photos sent for readings and pictures</h2>
+  <p>When you take a scan or add a product, the App sends those photos over an encrypted connection to our server. Our server passes them to an AI provider, which produces the reading or the product's verdict, and returns the result to the App.</p>
+  <p>When you ask for your Day 90 picture or try a look, the App sends your back photo and what you chose (a length, a color, a hairstyle). Our server asks an AI provider to edit that photo and returns the picture to the App.</p>
+  <p>Our server does not store your photos. A finished picture is held in memory for at most 15 minutes, so the App can still collect it if you left while it was being made; it is then discarded.</p>
+  <p>With a scan, the App also sends text context: your goal, your previous scores and the kinds of products you use.</p>
+  <p>The AI providers process this data under their API terms, which do not allow it to use the content to train its models.</p>
 
   <h2>Information kept on our server</h2>
   <ul>
     <li><strong>Your free onboarding reading:</strong> for the free onboarding scan only, we keep the text result of that reading (your hair profile, never the photo), linked to your anonymous identifier, so the free scan is counted once and its result can be restored.</li>
-    <li><strong>Usage records:</strong> each time the App requests an analysis, we record your anonymous identifier and the time, so we can apply fair-use limits and control costs. These records are kept for a limited period.</li>
+    <li><strong>Usage records:</strong> each time the App requests a reading or a picture, we record your anonymous identifier and the time, so we can apply fair-use limits, count your weekly looks and control costs. These records are kept for a limited period.</li>
+    <li><strong>Creator code:</strong> if you enter a creator code, we keep the code and the date, linked to your anonymous identifier, so its bonus is given once.</li>
+    <li><strong>Reports:</strong> if you report a picture, we keep your reason, your note if you wrote one, the kind of picture and the look's name, linked to your anonymous identifier. Never the picture itself.</li>
+    <li><strong>Blocked devices:</strong> if a device misuses the pictures, we keep its anonymous identifier on a list of devices that can no longer make pictures.</li>
   </ul>
 
   <h2>Analytics</h2>
@@ -77,15 +83,15 @@
 
   <h2>Permissions</h2>
   <ul>
-    <li><strong>Camera and photo library:</strong> used only to take or choose your scan photos and product photos.</li>
-    <li><strong>Notifications:</strong> local reminders scheduled on your device (a care reminder and a weekly scan reminder). They are not sent through a server.</li>
+    <li><strong>Camera and photo library:</strong> used only to take or choose your scan photos and product photos, and to save a picture to your photos when you ask.</li>
+    <li><strong>Notifications:</strong> local reminders scheduled on your device (your daily step, your scan day, and a note when a picture you asked for is ready). They are not sent through a server.</li>
   </ul>
 
   <h2>Third-party services</h2>
   <ul>
     <li><strong>Apple:</strong> processes App Store payments. Apple may also collect standard diagnostics (such as crash reports) according to your device settings and <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a>.</li>
-    <li><strong>RevenueCat:</strong> manages subscriptions. It receives your anonymous identifier and your purchase status. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's privacy policy</a>.</li>
-    <li><strong>An AI provider:</strong> produces your readings from the photos and text context described above.</li>
+    <li><strong>RevenueCat:</strong> manages subscriptions. It receives your anonymous identifier and your purchase status. If you installed the App from an Apple Search Ads campaign, Apple's own attribution service tells RevenueCat which campaign it was, so we can see which ads bring subscribers; this does not use the advertising identifier and does not track you across apps. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's privacy policy</a>.</li>
+    <li><strong>AI providers:</strong> produce your readings and your pictures from the photos and choices described above.</li>
     <li><strong>A cloud hosting provider:</strong> hosts our server.</li>
     <li><strong>An analytics provider:</strong> receives the anonymous usage events described above.</li>
   </ul>
@@ -94,9 +100,9 @@
   <h2>Data retention and deletion</h2>
   <ul>
     <li>Data on your device stays there until you delete it. Deleting the App removes all locally stored data, including your anonymous identifier.</li>
-    <li>Photos sent for analysis are not stored on our server.</li>
+    <li>Photos sent for readings and pictures are not stored on our server; a finished picture is held in memory for at most 15 minutes.</li>
     <li>Your free onboarding reading is kept on our server, linked to your anonymous identifier, for as long as it is needed for the purposes above or until you ask us to delete it.</li>
-    <li>Usage records are kept for a limited period.</li>
+    <li>Usage records are kept for a limited period. Creator codes, reports and blocked devices are kept for as long as they are needed for the purposes above.</li>
   </ul>
   <p>You can ask us to delete the records on our server tied to your anonymous identifier at any time by emailing us. Because the App has no accounts, we will reply with what we need to find your data.</p>
 
