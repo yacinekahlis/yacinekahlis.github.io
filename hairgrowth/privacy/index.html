@@ -40,7 +40,7 @@
   <nav><a href="../">Mane</a></nav>
 
   <h1>Privacy Policy</h1>
-  <p class="date">Effective date: November 1, 2026</p>
+  <p class="date">Effective date: December 1, 2026</p>
 
   <p>This Privacy Policy explains how Mane (&ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, uses, and protects your information when you use the Mane mobile application (the &ldquo;App&rdquo;), published by Yacine Kahlis. By using the App you agree to the practices described here.</p>
 
@@ -69,17 +69,26 @@
   <p>With a scan, the App also sends text context: your goal, your previous scores and the kinds of products you use.</p>
   <p>The AI providers process this data under their API terms, which do not allow it to use the content to train its models.</p>
 
+  <h2>Face data</h2>
+  <p>Mane does not recognize, identify or measure faces. It does not use face detection, Face ID, the depth data of the TrueDepth camera, ARKit face tracking or any other face technology, and it creates no face template, face geometry or other biometric identifier.</p>
+  <ul>
+    <li><strong>Photos that can show your face.</strong> Mane works with ordinary photos that you choose to take or pick. Some of them can show your face: the hairline view of each scan, taken facing the camera with your hair pulled back; the part view, taken from above, which can show your forehead; any photo you choose from your library instead of taking one.</li>
+    <li><strong>How we use them.</strong> Only to read your hair (your Hair Score and its notes), to compare a scan with your previous one, and to make your Day 90 picture and the looks you ask for. The AI is asked about your hair only, never to recognize or describe your face. When it edits a photo, it is instructed to change your hair only and to leave your face as it is. We do not use your photos for analytics or advertising, we do not sell them, and we do not use them to train AI models.</li>
+    <li><strong>Who receives them.</strong> When you take a scan, ask for your Day 90 picture or try a look, the App sends a resized copy of the photos it needs over an encrypted connection to our server. Our server passes them to a third-party AI processing service, which returns the reading or the picture. We use more than one such service, for different tasks and as a backup. These services process the photos under their API terms: they do not use them to train their models, and they may keep them for a limited time only to detect abuse.</li>
+    <li><strong>Where they are stored and for how long.</strong> On your phone: your photos and the pictures made for you stay in the App's storage, and in the device backups you set up with Apple, until you delete them. On our server: we do not keep your photos or pictures, and your photos are never written to our logs. They exist on our server only while your request is being handled. A finished picture is kept in memory for at most 15 minutes, so the App can still collect it if you left while it was being made, and is then discarded. The text we keep on our server (see &ldquo;Information kept on our server&rdquo;) never contains a photo or any face data.</li>
+    <li><strong>Deleting them.</strong> Settings &rsaquo; Delete everything erases every photo and picture the App stored on your phone, and so does deleting the App. Nothing needs to be deleted on our server, because your photos are not kept there.</li>
+  </ul>
+
   <h2>Information kept on our server</h2>
   <ul>
     <li><strong>Your free onboarding reading:</strong> for the free onboarding scan only, we keep the text result of that reading (your hair profile, never the photo), linked to your anonymous identifier, so the free scan is counted once and its result can be restored.</li>
     <li><strong>Usage records:</strong> each time the App requests a reading or a picture, we record your anonymous identifier and the time, so we can apply fair-use limits, count your weekly looks and control costs. These records are kept for a limited period.</li>
-    <li><strong>Creator code:</strong> if you enter a creator code, we keep the code and the date, linked to your anonymous identifier, so its bonus is given once.</li>
     <li><strong>Reports:</strong> if you report a picture, we keep your reason, your note if you wrote one, the kind of picture and the look's name, linked to your anonymous identifier. Never the picture itself.</li>
     <li><strong>Blocked devices:</strong> if a device misuses the pictures, we keep its anonymous identifier on a list of devices that can no longer make pictures.</li>
   </ul>
 
   <h2>Analytics</h2>
-  <p>We use an analytics provider to understand how the App is used. It receives anonymous product-usage events, such as the screens you view and the features you use, tied to your anonymous identifier. It never receives your photos, your name, or text you write.</p>
+  <p>We use an analytics provider to understand how the App is used. It receives anonymous product-usage events, such as the screens you view and the features you use, tied to your anonymous identifier. It never receives your photos, your name, or text you write, except the creator code you type, if you type one, so we know which video brought you. A creator code is checked on your device and only chooses which App Store free-trial offer the paywall shows; it is not sent to our server and unlocks nothing by itself.</p>
 
   <h2>Permissions</h2>
   <ul>
@@ -102,7 +111,7 @@
     <li>Data on your device stays there until you delete it. Deleting the App removes all locally stored data, including your anonymous identifier.</li>
     <li>Photos sent for readings and pictures are not stored on our server; a finished picture is held in memory for at most 15 minutes.</li>
     <li>Your free onboarding reading is kept on our server, linked to your anonymous identifier, for as long as it is needed for the purposes above or until you ask us to delete it.</li>
-    <li>Usage records are kept for a limited period. Creator codes, reports and blocked devices are kept for as long as they are needed for the purposes above.</li>
+    <li>Usage records are kept for a limited period. Reports and blocked devices are kept for as long as they are needed for the purposes above.</li>
   </ul>
   <p>You can ask us to delete the records on our server tied to your anonymous identifier at any time by emailing us. Because the App has no accounts, we will reply with what we need to find your data.</p>
 
